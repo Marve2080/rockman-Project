@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="https://unpkg.com/simpledotcss/simple.min.css"> -->
+     <link rel = "stylesheet" href="/create.css">
+    <title>SignUp</title>
+</head>
+<body>
+    <header>
+        
+
+    </header>
+    <main>
+        <form action="/register" method="POST">
+            <% errors.forEach(error => { %>
+            <p class="notice"><%= error %></p>
+            <% }) %>
+            <h2><a href="/" class="logo"><img src="/img/rocky4.png"></a></h2>
+        <fieldset>
+            <legend>Create an account</legend>
+            <label for="fullname"><small>Fullname</small></label>
+            <input type="text" id="fullname" name="fullname" autocomplete="off">
+
+            <label for="username"><small>Username</small></label>
+            <input type="text" id="username" name="username" autocomplete="off">
+
+            <label for="company"><small>Company</small></label>
+            <input type="text" id="company" name="company" autocomplete="off">
+            
+            <label for="password"><small>Password</small></label>
+            <input type="password" id="password" name="password" autocomplete="off">
+
+            <br />
+            <button>Sign Up</button>
+            
+        </fieldset>
+        <p class="taken">Already have an account? <br/> 
+            <a  class="taken" href="/login">Log In</a></p>
+            
+    </form>
+    </main>
+
+    
+    
+</body>
+</html>

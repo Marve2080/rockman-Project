@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Sign In </title>
+        <link rel ="stylesheet" href="/create.css" />
+    </head>
+    <body>
+        <!-- Registration Form -->
+    <main>
+        <form action="/login" method="POST">
+            <% errors.forEach(error => { %>
+            <p class="notice"><%= error %></p>
+            <% }) %>
+            <h2><a href="/" class="logo"><img src="/img/rocky4.png"></a></h2>
+        <fieldset>
+            <legend>Login</legend>
+
+            <label for="username"><small>Username</small></label>
+            <input type="text" id="username" name="username" autocomplete="off">
+            
+            <label for="password"><small>Password</small></label>
+            <input type="password" id="password" name="password" autocomplete="off">
+
+            <br />
+            <button>Log In</button>
+        </fieldset>
+        <p class="taken"> 
+            <a  class="taken" href="/create">Create an account</a></p>
+    </form>
+    </main>
+    </body>
+</html>
